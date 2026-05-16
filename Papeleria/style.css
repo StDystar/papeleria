@@ -1,0 +1,64 @@
+/* General */
+body {
+    margin: 0;
+    font-family: 'Arial', sans-serif; 
+}
+
+header {
+    background: #FFF4A2;
+    border-bottom: 2px solid #000000;
+    box-shadow: 0px 4px 4px rgba(0, 0, 0, 0.25);
+    padding: 10px 20px;
+}
+
+.header-container {
+    display: flex;
+    justify-content: space-between; /* Manda el logo a un lado y el nav al otro */
+    align-items: center;
+    max-width: 1200px;
+    margin: 0 auto;
+}
+
+/* Logo */
+.logo img {
+    height: 200px;
+    display: block;
+}
+
+/* Navegación */
+.main-nav ul {
+    list-style: none; /* Quita los puntos de la lista */
+    display: flex;
+    gap: 40px; /* Espacio entre cada link */
+    margin: 0;
+    padding: 0;
+}
+
+.main-nav ul li a {
+    display:flex;
+    align-items: center;
+    justify-content: center;
+    width: 150px;
+    height: 70px;
+    border-radius: 30%;
+    background: #FFF4A2;
+    border: 2px solid #000000;
+    text-decoration: none;
+    font-weight: bold;
+    transition-delay : 0.1s;
+ }   
+
+
+
+
+
+.main-nav a {
+    text-decoration: none;
+    color: #000000;
+    font-weight: bold;
+    font-size: 24px;
+}
+
+.main-nav a:hover {
+    color: #6daadb; /* Un pequeño efecto al pasar el mouse */
+}
